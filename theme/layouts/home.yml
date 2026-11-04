@@ -18,6 +18,8 @@ definitions:
       Suez One
     {%- elif config.theme.language == "ko" -%}
       Noto Sans KR
+    {%- elif config.theme.language == "ja" -%}
+      Noto Serif JP
     {%- elif config.theme.language == ("ru" or "zh-Hant" or "zh-TW") -%}
       Noto Sans TC
     {%- else -%}
