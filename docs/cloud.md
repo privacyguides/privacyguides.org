@@ -86,9 +86,9 @@ The Proton Drive web application was independently audited by Securitum in [2021
 Tresorit has received a number of independent security audits:
 
 - [2025](https://tresorit.com/blog/tresorits-security-validated-again-by-independent-third-party-auditor-2025-pentest-results): Penetration Testing by an unnamed auditor.
-    - This review studied the technical security of Tresorit’s end-to-end encryption, web, mobile and desktop applications, addressing selected components of products like Tresorit SecureCloud and Tresorit Engage.
+    - This review tested the technical security of Tresorit’s end-to-end encryption, web, mobile and desktop applications, addressing selected components of products like Tresorit SecureCloud and Tresorit Engage.
     - Accorring to Tresorit, the test was conducted by an "internationally renowned third-party auditor."
-    - The review found Tresorit’s claim regarding end-to-end encryption to be well founded.
+    - The auditor found Tresorit’s claim regarding end-to-end encryption to be well founded.
 - [2024](https://tresorit.com/blog/tresorit-receives-common-criteria-eal4-certification): CC EAL4+ [Certification](https://www.commoncriteriaportal.org/files/epfiles/cr_tresorit_core_interface_5.0_v1.0_en.pdf)
 - [2022](https://tresorit.com/blog/tresorit-receives-iso-27001-certification): ISO/IEC 27001:2013[^1] Compliance [Certification](https://certipedia.com/quality_marks/9108644476) by TÜV Rheinland InterCert Kft
 - [2021](https://tresorit.com/blog/fresh-penetration-testing-confirms-tresorit-security): Penetration Testing by Computest
