@@ -45,7 +45,7 @@ The best way to get individual help is from our community on Discourse. If you n
 
 You may also email the entire team at <team@privacyguides.org>. This is a shared inbox that could be read by any [team member](https://discuss.privacyguides.net/u?group=team&order=solutions&period=all), so please consider what sensitive information you share via email accordingly.
 
-**Please note:** We do not offer paid placements, sponsored listings, advertising, affiliate or referral links, and we do not review products upon request, paid or otherwise. Such emails will not receive a response.
+**Please note:** We do not offer paid placements, sponsored listings, advertising, affiliate or referral links, and we do not review products upon request, paid or otherwise. Such emails will not receive a response. For organizational donations or membership, contact MAGIC Grants at [info@magicgrants.org](mailto:info@magicgrants.org).
 
 We will do our best to respond to all other queries in a timely manner, but please understand we are unable to provide individualized advice to everyone who asks. If you have a question about privacy, you will receive a much more detailed and timely response from the Privacy Guides community by [asking on our forum](https://discuss.privacyguides.net/c/privacy/questions/8).
 
