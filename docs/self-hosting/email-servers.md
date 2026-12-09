@@ -5,6 +5,14 @@ icon: material/email
 description: For our more technical readers, self-hosting your own email can provide additional privacy assurances by having maximum control over your data.
 cover: email.webp
 ---
+
+<!--
+SPDX-FileCopyrightText: 2019-2026 Jonah Aragon and Daniel Gray
+SPDX-FileCopyrightText: 2020-2026 The Privacy Guides contributors
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 <small>Protects against the following threat(s):</small>
 
 - [:material-server-network: Service Providers](../basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
@@ -23,7 +31,7 @@ Advanced system administrators may consider setting up their own **email server*
 **Stalwart** is a newer mail server written in Rust which supports JMAP in addition to the standard IMAP, POP3, and SMTP. It has a wide variety of configuration options, but also defaults to very reasonable settings in terms of both security and features, making it easy to use immediately. It has web-based administration with TOTP 2FA support and allows you to enter your public PGP key to encrypt **all** incoming messages.
 
 [:octicons-home-16: Homepage](https://stalw.art){ .md-button .md-button--primary }
-[:octicons-info-16:](https://stalw.art/docs/get-started){ .card-link title="Documentation" }
+[:octicons-info-16:](https://stalw.art/docs/install){ .card-link title="Documentation" }
 [:octicons-code-16:](https://github.com/stalwartlabs){ .card-link title="Source Code" }
 [:octicons-heart-16:](https://github.com/sponsors/stalwartlabs){ .card-link title="Contribute" }
 

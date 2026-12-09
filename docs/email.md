@@ -7,6 +7,14 @@ cover: email.webp
 global:
  - [randomize-element, "table tbody"]
 ---
+
+<!--
+SPDX-FileCopyrightText: 2019-2026 Jonah Aragon and Daniel Gray
+SPDX-FileCopyrightText: 2015-2026 The Privacy Guides contributors
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 <small>Protects against the following threat(s):</small>
 
 - [:material-server-network: Service Providers](basics/common-threats.md#privacy-from-service-providers){ .pg-teal }
@@ -183,7 +191,7 @@ Mailbox Mail also supports the discovery of public keys via HTTP from their WKD.
 
 #### :material-information-outline:{ .pg-blue } Account Termination
 
-Your account will be set to a restricted user account when your contract ends. It will be irrevocably deleted after [30 days](https://kb.mailbox.org/en/en/private/account/reactivate-a-deleted-account/).
+Your account will be set to a restricted user account when your contract ends. It will be irrevocably deleted after [30 days](https://kb.mailbox.org/en/private/account/reactivate-a-deleted-account).
 
 #### :material-information-outline:{ .pg-blue } Additional Functionality
 
