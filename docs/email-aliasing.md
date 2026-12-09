@@ -47,9 +47,7 @@ Email aliasing services also have a number of benefits over "temporary email" se
 
 <div class="grid cards" markdown>
 
-- ![Addy.io logo](assets/img/email-aliasing/addy.svg){ .twemoji } [Addy.io](email-aliasing.md#addyio)
-- ![Firefox Relay logo](assets/img/email-aliasing/firefoxrelay.svg){ .twemoji } [Firefox Relay](email-aliasing.md#firefox-relay)
-- ![SimpleLogin logo](assets/img/email-aliasing/simplelogin.svg){ .twemoji } [SimpleLogin](email-aliasing.md#simplelogin)
+- ![Firefox Relay logo](assets/images/email-aliasing/firefoxrelay.svg){ .twemoji } [Firefox Relay](email-aliasing.md#firefox-relay)
 - ![Addy.io logo](assets/images/email-aliasing/addy.svg){ .twemoji } [Addy.io](email-aliasing.md#addyio)
 - ![SimpleLogin logo](assets/images/email-aliasing/simplelogin.svg){ .twemoji } [SimpleLogin](email-aliasing.md#simplelogin)
 
@@ -105,7 +103,7 @@ If you cancel your subscription, you will still enjoy the features of your paid 
 
 <div class="admonition recommendation" markdown>
 
-![Firefox Relay logo](assets/img/email-aliasing/firefoxrelay.svg){ align=right }
+![Firefox Relay logo](assets/images/email-aliasing/firefoxrelay.svg){ align=right }
 
 **Firefox Relay** is a free service which provides email aliases, and optionally provides paid features like unlimited aliases, blocking promotional emails and custom subdomains.
 
