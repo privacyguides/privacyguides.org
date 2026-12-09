@@ -85,8 +85,12 @@ The Proton Drive web application was independently audited by Securitum in [2021
 
 Tresorit has received a number of independent security audits:
 
+- [2024](https://tresorit.com/blog/tresorit-receives-common-criteria-eal4-certification): CC EAL4+ [Certification](https://www.commoncriteriaportal.org/files/epfiles/cr_tresorit_core_interface_5.0_v1.0_en.pdf)
+- [2023](https://tresorit.com/blog/fresh-penetration-testing-confirms-tresorit-security): Penetration Testing by CCLabs
+    - This review assessed the security of the Tresorit cryptography and key management implementations, secure network communications, cryptographic components of the Windows application, and the related components.
+    - No vulnerabilities were found.
 - [2022](https://tresorit.com/blog/tresorit-receives-iso-27001-certification): ISO/IEC 27001:2013[^1] Compliance [Certification](https://certipedia.com/quality_marks/9108644476) by TÜV Rheinland InterCert Kft
-- [2021](https://tresorit.com/blog/fresh-penetration-testing-confirms-tresorit-security): Penetration Testing by Computest
+- [2021](https://web.tresorit.com/l/mAHuP#VLdAzyRl8w3-CVBCiVChcg): Penetration Testing by Computest
     - This review assessed the security of the Tresorit web client, Android app, Windows app, and associated infrastructure.
     - Computest discovered two vulnerabilities which have been resolved.
 - [2019](https://tresorit.com/blog/ernst-young-review-verifies-tresorits-security-architecture): Penetration Testing by Ernst & Young.
