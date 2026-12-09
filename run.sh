@@ -68,22 +68,27 @@ if [[ "$blog" == false ]]; then
   if [ "$language" == "he" ]; then
     export BUILD_THEME_FONT_CODE="Cousine"
     export BUILD_THEME_FONT_TEXT="Open Sans"
-  fi
-
   # Set font if Korean
-  if [ "$language" == "ko" ]; then
+  elif [ "$language" == "ko" ]; then
     export BUILD_THEME_FONT_CODE="Noto Sans KR"
     export BUILD_THEME_FONT_TEXT="Noto Sans KR"
+  # Set font if arabic
+  elif [ "$language" == "ar" ]; then
+    export BUILD_THEME_FONT_CODE="ABeeZee"
+    export BUILD_THEME_FONT_TEXT="Open Sans"
+  # set font if japanese
+  elif [ "$language" == "ja" ]; then
+    export BUILD_THEME_FONT_CODE="Noto Sans JP"
+    export BUILD_THEME_FONT_TEXT="Noto Sans JP"
   fi
-
   # Set font if russian or chinese
-  if [[ "ru zh-Hant zh-TW" =~ $language ]]; then
+  elif [[ "ru zh-Hant zh-TW" =~ $language ]]; then
     export BUILD_THEME_FONT_CODE="Noto Sans TC"
     export BUILD_THEME_FONT_TEXT="Noto Sans TC"
   fi
 
   # Set stylesheet if language is non-latin
-  if [[ "he ko ru zh-Hant zh-TW" =~ $language ]]; then
+  if [[ "ar he ko ja ru zh-Hant zh-TW" =~ $language ]]; then
     export TRANSLATION_STYLESHEET="assets/stylesheets/lang-$language.css?v=20240410"
   fi
 
