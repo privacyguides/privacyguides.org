@@ -60,24 +60,35 @@ if [[ "$blog" == false ]]; then
 
   # Source per-language strings
   set -a
-    # shellcheck disable=SC1090
-    source "includes/strings.$language.env"
+  # shellcheck disable=SC1090
+  source "includes/strings.$language.env"
   set +a
 
   # Set font if hebrew
   if [ "$language" == "he" ]; then
     export BUILD_THEME_FONT_CODE="Cousine"
     export BUILD_THEME_FONT_TEXT="Open Sans"
+  # Set font if Korean
+  elif [ "$language" == "ko" ]; then
+    export BUILD_THEME_FONT_CODE="Noto Sans KR"
+    export BUILD_THEME_FONT_TEXT="Noto Sans KR"
+  # Set font if arabic
+  elif [ "$language" == "ar" ]; then
+    export BUILD_THEME_FONT_CODE="ABeeZee"
+    export BUILD_THEME_FONT_TEXT="Open Sans"
+  # set font if japanese
+  elif [ "$language" == "ja" ]; then
+    export BUILD_THEME_FONT_CODE="Noto Sans JP"
+    export BUILD_THEME_FONT_TEXT="Noto Sans JP"
   fi
-
   # Set font if russian or chinese
-  if [[ "ru zh-Hant zh-TW" =~ $language ]]; then
+  elif [[ "ru zh-Hant zh-TW" =~ $language ]]; then
     export BUILD_THEME_FONT_CODE="Noto Sans TC"
     export BUILD_THEME_FONT_TEXT="Noto Sans TC"
   fi
 
-  # Set stylesheet if hebrew or russian or chinese
-  if [[ "he ru zh-Hant zh-TW" =~ $language ]]; then
+  # Set stylesheet if language is non-latin
+  if [[ "ar he ko ja ru zh-Hant zh-TW" =~ $language ]]; then
     export TRANSLATION_STYLESHEET="assets/stylesheets/lang-$language.css?v=20240410"
   fi
 
