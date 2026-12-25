@@ -15,13 +15,23 @@ Support our mission to defend digital rights and spread the word about mass surv
 
 <!-- markdownlint-disable-next-line -->
 [:material-heart:{ .pg-red } Become a Member](https://donate.magicgrants.org/privacyguides/membership){ class="md-button md-button--primary" data-portal="signup" }
+[With cryptocurrency](https://donate.magicgrants.org/privacyguides/membership){ class="md-button" }
 
-[Become a Member (Cryptocurrency)](https://donate.magicgrants.org/privacyguides/membership){ class="md-button" }
-[One-Time Donation](https://donate.magicgrants.org/privacyguides/donate/privacyguides){ class="md-button" }
+## One-Time or Recurring Donations
+
+Although these do not confer membership benefits, we greatly appreciate any contribution you are willing to make to support our work.
+
+[One-Time Donation (Crypto or Card)](https://donate.magicgrants.org/privacyguides/donate/privacyguides){ class="md-button" }
+
+- [Join GitHub Sponsors](https://github.com/sponsors/privacyguides) (one-time or monthly from $3/month)
+- [Donate with your donor-advised fund](https://www.privacyguides.org/daf/) (fee-free!)
+- [Donate stocks](https://www.every.org/privacy-guides?donateTo=privacy-guides#/donate/stocks) (fee-free!)
+- [Donate via bank/ACH](https://www.every.org/privacy-guides?donateTo=privacy-guides#/donate/bank) (fee-free!)
+- [Venmo us](https://www.every.org/privacy-guides?donateTo=privacy-guides#/donate/venmo)
 
 <small markdown>
 
-MAGIC Grants is our fiscal host, and their custom, open-source donation platform allows you to donate to our project with **Monero**, **Litecoin (MWEB)**, **Bitcoin**, or **debit/credit card**. You can also donate using [:simple-github: GitHub Sponsors](https://github.com/sponsors/privacyguides).
+MAGIC Grants is our fiscal host, and their custom, open-source donation platform allows you to donate to our project with **Monero**, **Litecoin (MWEB)**, **Bitcoin**, or **debit/credit card**.
 
 </small>
 
