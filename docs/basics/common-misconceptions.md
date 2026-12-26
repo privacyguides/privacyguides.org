@@ -86,12 +86,12 @@ One of the clearest threat models is one where people *know who you are* and one
 
    We don't suggest using a VPN or Tor for any of these things, as your identity is already known through other means.
 
-    <div class="admonition tip" markdown>
-    <p class="admonition-title">Tip</p>
+  <div class="admonition tip" markdown>
+  <p class="admonition-title">Tip</p>
 
-    When shopping online, the use of a [parcel locker](https://en.wikipedia.org/wiki/Parcel_locker) can help keep your physical address private.
+  When shopping online, the use of a [parcel locker](https://en.wikipedia.org/wiki/Parcel_locker) can help keep your physical address private.
 
-    </div>
+  </div>
 
 2. **Unknown identity** - An unknown identity could be a stable pseudonym that you regularly use. It is not anonymous because it doesn't change. If you're part of an online community, you may wish to retain a persona that others know. This pseudonym isn't anonymous because—if monitored for long enough—details about the owner can reveal further information, such as the way they write, their general knowledge about topics of interest, etc.
 
