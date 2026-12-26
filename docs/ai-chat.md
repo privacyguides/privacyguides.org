@@ -157,6 +157,23 @@ Mozilla has made llamafiles available for only some Llama and Mistral models, wh
 
 To circumvent these issues, you can [load external weights](https://github.com/Mozilla-Ocho/llamafile#using-llamafile-with-external-weights).
 
+## AI Agents
+
+### Glidepath
+
+<div class="admonition recommendation" markdown>
+
+**Glidepath** is an open-source, real-time computer-use agent for macOS, built natively in Swift. Talk to your Mac (voice or text) and watch it work: it reads the frontmost app's Accessibility tree and performs real clicks and keystrokes, or points at things on screen with a labelled ghost pointer.
+
+Speech recognition runs on-device, and audio, frames, and text go straight from your Mac to the AI provider you choose — Claude, Gemini, or an agent CLI such as Claude Code, OpenCode, Codex, or Gemini CLI — with no server in between. Agents run locked down: their built-in shell, file, and web tools are switched off, and they only get Glidepath's screen tools.
+
+[:octicons-repo-16: Repository](https://github.com/Treamz/glidepath){ .md-button .md-button--primary }
+[:octicons-info-16:](https://treamz.me/blog/glidepath-computer-use-agent){ .card-link title="Documentation" }
+
+</div>
+
+Glidepath requires macOS 26 or later and at least one AI provider: a Gemini API key, an Anthropic API key, or a signed-in agent CLI. It never types passwords, and anything that sends, posts, buys, or deletes gets a countdown you can cancel.
+
 ## Securely Downloading Models
 
 If you use an AI client that maintains their own library of model files (such as [Ollama](#ollama-cli) and [Llamafile](#llamafile)), you should download it from there. However, if you want to download models not present in their library, or use an AI client that doesn't maintain its library (such as [Kobold.cpp](#koboldcpp)), you will need to take extra steps to ensure that the AI model you download is safe and legitimate.
