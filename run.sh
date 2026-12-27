@@ -80,7 +80,6 @@ if [[ "$blog" == false ]]; then
   elif [ "$language" == "ja" ]; then
     export BUILD_THEME_FONT_CODE="Noto Sans JP"
     export BUILD_THEME_FONT_TEXT="Noto Sans JP"
-  fi
   # Set font if russian or chinese
   elif [[ "ru zh-Hant zh-TW" =~ $language ]]; then
     export BUILD_THEME_FONT_CODE="Noto Sans TC"
