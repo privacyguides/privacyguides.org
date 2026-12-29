@@ -94,7 +94,7 @@ Notable free features:
 - [x] Unlimited Standard Aliases
 - [ ] No Outgoing Replies
 - [x] 1 Recipient Mailbox
-- [x] Automatic PGP Encryption[^1]
+- [ ] Automatic PGP Encryption[^1] is only available on paid plans
 
 If you cancel your subscription, you will still enjoy the features of your paid plan until the billing cycle ends. After the end of your current billing cycle, most paid features (including any custom domains) will be [deactivated](https://addy.io/faq/#what-happens-if-i-have-a-subscription-but-then-cancel-it), paid account settings will be reverted to their defaults, and catch-all will be enabled if it was previously disabled.
 
