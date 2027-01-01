@@ -12,9 +12,16 @@ description: Differential privacy is a mathematically rigorous framework for add
 preview:
   cover: blog/assets/images/differential-privacy/cover.webp
 ---
+
+<!--
+SPDX-FileCopyrightText: 2025-2026 Fria
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 # What is Differential Privacy?
 
-!["Differential Privacy" text with a series of ones and zeros being obscured with a blur filter](../assets/images/differential-privacy/cover.webp)
+!["Differential Privacy" text with a series of ones and zeros being obscured with a blur filter](../assets/images-blog/differential-privacy/cover.webp)
 <small aria-hidden="true">Image: Privacy Guides / Jordan Warne</small>
 
 Is it possible to collect data from a large group of people but protect each individual's privacy? In this entry of my series on [privacy-enhancing technologies](../tags.md/#tag:privacy-enhancing-technologies), we'll discuss differential privacy and how it can do just that.<!-- more -->

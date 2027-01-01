@@ -4,6 +4,14 @@ description: If you've been a privacy advocate for a while, maybe it's time to l
 icon: fontawesome/solid/fist-raised
 cover: activism/banner-toolbox-tip-organize.webp
 ---
+
+<!--
+SPDX-FileCopyrightText: 2026 MAGIC Privacy Guides Fund (Magic Grants)
+SPDX-FileContributor: Em
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 If you've been a privacy advocate for a while, maybe it's time to level up and **grow as a leader** in your community.
 
 Becoming a leader can mean many things. Maybe for you, it's starting a local meetup, preparing educational workshops, organizing an event or protest, initiating online projects with a team, or even starting your own organization!
@@ -111,7 +119,7 @@ Here are a few privacy-focused tools and services that can help you to organize 
 
 <div class="admonition recommendation" markdown>
 
-![CryptPad logo](../../assets/img/document-collaboration/cryptpad.svg){ align=right }
+![CryptPad logo](../../assets/images/document-collaboration/cryptpad.svg){ align=right }
 
 **CryptPad** is a free open-source collaborative office suite that uses end-to-end encryption.
 
@@ -125,7 +133,7 @@ Here are a few privacy-focused tools and services that can help you to organize 
 
 <div class="admonition recommendation" markdown>
 
-![Mastodon logo](../../assets/img/social-networks/mastodon.svg){ align=right }
+![Mastodon logo](../../assets/images/social-networks/mastodon.svg){ align=right }
 
 **Mastodon** is a free and open-source microblogging social network.
 
@@ -139,7 +147,7 @@ Here are a few privacy-focused tools and services that can help you to organize 
 
 <div class="admonition recommendation" markdown>
 
-![Element logo](../../assets/img/social-networks/element.svg){ align=right }
+![Element logo](../../assets/images/social-networks/element.svg){ align=right }
 
 **Element** is a free open-source client for the [Matrix](https://matrix.org/) open standard for chat-room group communication.
 
@@ -152,7 +160,7 @@ Here are a few privacy-focused tools and services that can help you to organize 
 
 <div class="admonition recommendation" markdown>
 
-![PeerTube logo](../../assets/img/social-networks/peertube.svg){ align=right }
+![PeerTube logo](../../assets/images/social-networks/peertube.svg){ align=right }
 
 **PeerTube** is a free open-source video platform developed by the French nonprofit [Framasoft](https://framasoft.org/en/).
 

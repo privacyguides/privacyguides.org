@@ -10,6 +10,13 @@ tags:
     - VPN
 license: BY-SA
 ---
+
+<!--
+SPDX-FileCopyrightText: 2024-2026 Fria
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 # Where are all the Multi-Party Relays?
 
 Multi-Party Relays (MPRs) are a technology that aims to provide better privacy protections than VPNs do. MPRs showed a lot of promise when they first emerged, but years later there are fewer options than ever. What happened?<!-- more -->
@@ -39,7 +46,7 @@ Enter Multi-Party Relays. Services like iCloud Private Relay and (the unfortunat
 Typically, the first relay is controlled by the provider (either Apple or INVISV in the previous examples), and the second relay is controlled by another company such as Fastly or Cloudflare. These are big names, so you won't need to worry about reliability.
 
 <figure markdown>
-  ![A diagram showing how your IP address is known to your ISP and Apple, and the server you're accessing is known to Cloudflare and the destination, in the case of iCloud Private Relay](../assets/images/where-are-all-the-mprs/icloud-private-relay.png)
+  ![A diagram showing how your IP address is known to your ISP and Apple, and the server you're accessing is known to Cloudflare and the destination, in the case of iCloud Private Relay](../assets/images-blog/where-are-all-the-mprs/icloud-private-relay.png)
   <figcaption>source: <a href="https://blog.cloudflare.com/icloud-private-relay/">blog.cloudflare.com</a></figcaption>
 </figure>
 

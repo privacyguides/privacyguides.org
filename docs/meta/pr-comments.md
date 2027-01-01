@@ -2,15 +2,23 @@
 title: Commenting on PRs
 description: A guide on participating in Pull Request discussions.
 ---
+
+<!--
+SPDX-FileCopyrightText: 2025-2026 Jonah Aragon
+SPDX-FileCopyrightText: 2025-2026 The Privacy Guides contributors
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 Please refrain from using the general **Add a comment** box in GitHub PRs when leaving a comment or performing a review.
 
-![Do not use the general "Add a comment" box in GitHub](../assets/img/meta/pr-avoid-general-comments.png)
+![Do not use the general "Add a comment" box in GitHub](../assets/images/meta/pr-avoid-general-comments.png)
 
 Comments that are left like this are not *threaded*, which makes it difficult to keep track of multiple conversations.
 
 Comments that are instead left in the manner described below will have a built-in reply box to keep conversations in a single thread. These comments can also be marked as resolved afterwards, so that discussion can be tracked more easily.
 
-![A screenshot of a comment in GitHub which has a built-in "reply" box, highlighted in orange.](../assets/img/meta/pr-threaded-comment.png)
+![A screenshot of a comment in GitHub which has a built-in "reply" box, highlighted in orange.](../assets/images/meta/pr-threaded-comment.png)
 
 ## Commenting
 

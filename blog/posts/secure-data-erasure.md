@@ -14,6 +14,14 @@ license: BY-SA
 description: Erasing data from your computer may seem like a simple task, but if you want to make sure the data is truly unrecoverable, there are some things you should consider.
 schema_type: AnalysisNewsArticle
 ---
+
+<!--
+SPDX-FileCopyrightText: 2022-2026 mfwmyfacewhen
+SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 # Erasing Data Securely From Your SSD or HDD
 
 **Erasing data** from your computer may seem like a simple task, but if you want to make sure the data is truly unrecoverable, there are some things you should consider.<!-- more -->
@@ -34,7 +42,7 @@ If the disk is a magnetic storage device, such as a spinning hard disk, we sugge
 
 Once you have your boot media, enter your system's UEFI settings and boot from the USB stick. Commonly used keys to access UEFI are ++f2++, ++f12++, or ++del++. Follow the on-screen prompts to wipe your data.
 
-![ShredOS](../assets/images/data-erasure/shredos.png)
+![ShredOS](../assets/images-blog/data-erasure/shredos.png)
 
 ### Flash Storage
 

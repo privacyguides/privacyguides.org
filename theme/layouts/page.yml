@@ -1,7 +1,10 @@
+# SPDX-FileCopyrightText: 2023-2026 Jonah Aragon and the Privacy Guides contributors
+# SPDX-License-Identifier: MIT
+
 definitions:
   - &background_image >-
     {%- if page.meta.cover -%}
-      theme/assets/img/cover/{{ page.meta.cover }}
+      docs/assets/images/cover/{{ page.meta.cover }}
     {%- else -%}
       {{ layout.background_image or "" }}
     {%- endif -%}
@@ -17,10 +20,16 @@ definitions:
     {{ layout.color or "#2d2d2d" }}
 
   - &title_font_family >-
-    {%- if config.theme.language == "he" -%}
+    {%- if config.theme.language == "ar" -%}
+      ABeeZee
+    {%- elif config.theme.language == "he" -%}
       Suez One
+    {%- elif config.theme.language == "ja" -%}
+      Noto Serif JP
     {%- elif config.theme.language == ("ru" or "zh-Hant" or "zh-TW") -%}
       Noto Serif TC
+    {%- elif config.theme.language == ("ko") -%}
+      Noto Serif KR
     {%- else -%}
       Bagnard
     {%- endif -%}
@@ -33,10 +42,16 @@ definitions:
     {%- endif -%}
 
   - &font_family >-
-    {%- if config.theme.language == "he" -%}
+    {%- if config.theme.language == "ar" -%}
+      ABeeZee
+    {%- elif config.theme.language == "he" -%}
       Suez One
+    {%- elif config.theme.language == "ja" -%}
+      Noto Serif JP
     {%- elif config.theme.language == ("ru" or "zh-Hant" or "zh-TW") -%}
       Noto Sans TC
+    {%- elif config.theme.language == ("ko") -%}
+      Noto Serif KR
     {%- else -%}
       Public Sans
     {%- endif -%}

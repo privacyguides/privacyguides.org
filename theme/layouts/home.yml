@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2023-2026 Jonah Aragon
+# SPDX-License-Identifier: MIT
+
 definitions:
   - &background_color >-
     #FFD06F
@@ -9,8 +12,14 @@ definitions:
     Bagnard
 
   - &font_family >-
-    {%- if config.theme.language == "he" -%}
+    {%- if config.theme.language == "ar" -%}
+      ABeeZee
+    {%- elif config.theme.language == "he" -%}
       Suez One
+    {%- elif config.theme.language == "ko" -%}
+      Noto Sans KR
+    {%- elif config.theme.language == "ja" -%}
+      Noto Serif JP
     {%- elif config.theme.language == ("ru" or "zh-Hant" or "zh-TW") -%}
       Noto Sans TC
     {%- else -%}

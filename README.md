@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2019-2026 Jonah Aragon and the Privacy Guides contributors
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 <!-- markdownlint-disable MD041 MD045 -->
 <div align="center">
   <a href="https://www.privacyguides.org">
@@ -60,18 +66,6 @@ The current list of team members can be found on [the executive committee page](
 
 All contributors to the site are listed [here](#contributors). If you have contributed to the website or project, please [add yourself](https://github.com/privacyguides/privacyguides.org/issues/2524) to the list or ask @jonaharagon to make the change.
 
-## Mirrors
-
-- **GitHub Pages:** [privacyguides.github.io/privacyguides.org](https://privacyguides.github.io/privacyguides.org/en/)
-- **BunnyCDN:** [privacyguides-org-production.b-cdn.net](https://privacyguides-org-production.b-cdn.net/en/)
-
-### Alternative Networks
-
-> [!NOTE]
-> Most hidden service providers are not very extensively used or tested, [which is why we strongly recommend Tor](https://www.privacyguides.org/en/tor/). Using other networks could be more likely to endanger your anonymity, so make sure you know what you're doing.
-
-- **Tor/onion:** [xoe4vn5uwdztif6goazfbmogh6wh5jc4up35bqdflu6bkdc5cas5vjqd.onion](http://www.xoe4vn5uwdztif6goazfbmogh6wh5jc4up35bqdflu6bkdc5cas5vjqd.onion)
-
 ### Git Mirrors
 
 [![GitHub](https://img.shields.io/static/v1?logo=github&label=&message=GitHub&color=000&style=for-the-badge)](https://github.com/privacyguides/privacyguides.org)
@@ -80,25 +74,9 @@ All contributors to the site are listed [here](#contributors). If you have contr
 [![Gitea](https://img.shields.io/static/v1?logo=gitea&label=&message=Gitea&color=000&style=for-the-badge)](https://code.privacyguides.dev/privacyguides/privacyguides.org)
 [![Forgejo](https://img.shields.io/static/v1?logo=forgejo&label=&message=Forgejo&color=000&style=for-the-badge)](https://git.jonaharagon.net/privacyguides/privacyguides.org)
 
-## License
-
-Copyright &copy; 2019 - 2024 [Privacy Guides contributors](#contributors).
-
-Privacy Guides content is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International Public License](/LICENSE), and the underlying source code used to format and display that content on [www.privacyguides.org](https://www.privacyguides.org) is licensed under the [MIT License](/LICENSE-CODE).
-
-Generally speaking, **content** can be found in the [`/docs`](/docs), [`/theme/assets/img`](/theme/assets/img) and [`/includes`](/includes) folders; and **source code** and configuration files can be found in the [`/config`](/config) and [`/theme`](/theme) folders, and in the root of this repository. Any source code snippets contained within documentation files are [MIT Licensed](/LICENSE-CODE). Please contact us if you require clarification on any of these terms.
-
-These licenses do not apply to any work where another license is otherwise noted.
-
-**Logos** in the [`/theme/assets/img`](/theme/assets/img) folder may not be original works of Privacy Guides and therefore cannot be (re)licensed by us. We believe that these logos obtained from third-party providers are either in the public domain or **fair use**. In a nutshell, legal [fair use doctrine](https://copyright.gov/fair-use/more-info.html) allows the use of copyrighted images in order to identify the subject for purposes of public comment. However, these logos and other images may still be subject to trademark laws in one or more jurisdictions. Before using this content, please ensure that it is used to identify the entity or organization that owns the trademark and that you have the right to use it under the laws which apply in the circumstances of your intended use. *When copying content from this website, you are solely responsible for ensuring that you do not infringe someone else's trademark or copyright.*
-
-You may comply with our license terms in any reasonable manner, but not in any way that suggests Privacy Guides endorses you or your use. You **may not** use the Privacy Guides branding in your own project without express approval from this project. Privacy Guides's brand trademarks include the "Privacy Guides" wordmark and shield logo.
-
-When you contribute to this repository you are doing so under the above licenses, and you are granting Privacy Guides a perpetual, worldwide, non-exclusive, transferable, royalty-free, irrevocable license with the right to sublicense such rights through multiple tiers of sublicensees, to reproduce, modify, display, perform and distribute your contribution as part of our project.
-
 ## Developing
 
-The only supported method of building and previewing this website locally is by running the automatic dev container. The easiest way to do this in your web browser without installing any software is to use [GitHub Codespaces](https://codespaces.new/privacyguides/privacyguides.org). To build the website locally, you will need the following software:
+The easiest way to develop this website in your browser without installing any software is to use [GitHub Codespaces](https://codespaces.new/privacyguides/privacyguides.org). To build the website *locally*, you will need the following software:
 
 - macOS/Windows: [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 - Linux: [Docker CE](https://docs.docker.com/get-started/get-docker/#supported-platforms)
@@ -106,9 +84,72 @@ The only supported method of building and previewing this website locally is by 
 - [Dev Containers for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) extension
 - [GitHub Desktop](https://github.com/apps/desktop) (optional)
 
-You can technically use any IDE which supports [development containers](https://containers.dev/), but YMMV. Docker Desktop has an experimental Dev Environments option which allows you to use any text editor under Settings > Features in development. We are only testing with the combination of software above.
+You can technically use any IDE which supports [development containers](https://containers.dev/), but YMMV. We are only testing with the combination of software above.
 
 Committing to this repository requires [signing your commits](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits) (`git config commit.gpgsign true`) unless you are making edits via the GitHub.com text editor interface. As of August 2022 the preferred signing method is [SSH commit signatures](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification#ssh-commit-signature-verification), but GPG signing is also acceptable. You should add your signing key to your GitHub profile.
+
+### Local builds
+
+Run these commands from the repository root inside the development container. (These commands run automatically if you are using a devcontainer/codespace)
+
+```sh
+./run.sh serve
+./run.sh --blog serve --dev-addr=localhost:8001
+```
+
+To build the production version locally, you use the same context as the release workflows:
+
+```sh
+BUILD_CONTEXT=production ./run.sh build
+BUILD_CONTEXT=production ./run.sh --blog build
+```
+
+These produce `site/en/` and `site/articles/`. The production context enables hardcoded navigation and template behavior, plus Git metadata for the English website.
+
+For translations, use the Crowdin client with `crowdin.yml`, or download the exported translations from `privacyguides/i18n` with Git, as workflows do:
+
+```sh
+(
+  translation_checkout=$(mktemp -d)
+  trap 'rm -rf "$translation_checkout"' EXIT
+  git clone --depth 1 --branch main https://github.com/privacyguides/i18n.git "$translation_checkout/repo" &&
+    cp -a "$translation_checkout/repo/i18n" "$translation_checkout/repo/includes" .
+)
+SITE_LANGUAGE=fr BUILD_CONTEXT=production ./run.sh build
+```
+
+This copies `/i18n/` and `/includes/` from a temporary checkout of `main` into this repository then removes the checkout. Repeat the above commands to refresh the files.
+
+To preview a translation inside the devcontainer, download the translation files as above, then run this from the repository root:
+
+```sh
+SITE_LANGUAGE=fr ./run.sh serve --dev-addr=0.0.0.0:8002
+```
+
+Replace `fr` with the language code you want to preview. Port 8002 avoids the English and articles previews already running on ports 8000 and 8001 respectively. Open `http://localhost:8002` directly, because the shared preview on port 1337 routes only English and articles.
+
+### Docker without an editor
+
+You can also build locally without VS Code or GitHub Actions. Initialize the brand assets and build the same image used by CI:
+
+```sh
+git submodule update --init theme/assets/brand
+docker build -t privacyguides-build:local .
+docker run --rm -it --user "$(id -u):$(id -g)" --env HOME=/tmp \
+  --volume "$PWD:/workspaces/privacyguides.org" privacyguides-build:local bash
+```
+
+This will give you a terminal where you can use the production commands above.
+
+CI also refreshes the members list before website builds and discussion lists after English builds. To reproduce those live-data updates locally, run the following inside the container around the website build:
+
+```sh
+python tools/generate-members.py > /tmp/members.md && cp /tmp/members.md includes/members.md
+BUILD_CONTEXT=production ./run.sh build
+bash tools/generate-topics.sh --all
+```
+
+Offline HTML can be built with `BUILD_OFFLINE=true ./run.sh build` or `BUILD_OFFLINE=true ./run.sh --blog build`.
 
 ## Releasing
 
@@ -120,6 +161,36 @@ It is required to create a GitHub release to publish the current site to privacy
 2. Push the tag to GitHub: `git push --tags`
 3. A GitHub Release will be automatically created and deployed to the live site.
     - You may wish to manually check or edit the release changelog/title after it is published for accuracy.
+
+<!-- SPDX-SnippetBegin -->
+<!--
+SPDX-SnippetCopyrightText: Open Source Guides authors
+SPDX-SnippetCopyrightText: 2019-2026 Jonah Aragon and the Privacy Guides contributors
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
+## License
+
+Generally speaking, content contributed to Privacy Guides is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International Public License](/LICENSE) (CC-BY-SA-4.0) unless otherwise noted. Source code written for Privacy Guides is licensed under the [MIT License](/LICENSE-CODE) unless otherwise noted. Source code includes the code in this repo for building this website, and code snippets on the website itself.
+
+<!-- REUSE-IgnoreStart -->
+
+This repository is compliant with the [REUSE](https://reuse.software/) specification. This means that every single file in this repository is tagged with metadata indicating the copyright holder(s) of the file and the license that asset is licensed under. For the avoidance of doubt, the REUSE/SPDX metadata is the only definitive source of what license a file in this project is licensed under. This metadata is typically found as a comment in the file's header, a `.license` sidecar file, or the `REUSE.toml` file. The metadata will indicate `SPDX-License-Identifier` alongside the name of the license, and the full text of the indicated license can be read in the corresponding file under [`LICENSES/`](/LICENSES/).
+
+<!-- REUSE-IgnoreEnd -->
+
+Please contact us if you require clarification on any of these terms.
+
+**Logos** in the [`/theme/assets/img`](/theme/assets/img) folder may not be original works of Privacy Guides and therefore cannot be (re)licensed by us. We believe that these logos obtained from third-party providers are either in the public domain or **fair use**. In a nutshell, legal [fair use doctrine](https://copyright.gov/fair-use/more-info.html) allows the use of copyrighted images in order to identify the subject for purposes of public comment. However, these logos and other images may still be subject to trademark laws in one or more jurisdictions. Before using this content, please ensure that it is used to identify the entity or organization that owns the trademark and that you have the right to use it under the laws which apply in the circumstances of your intended use. *When copying content from this website, you are solely responsible for ensuring that you do not infringe someone else's trademark or copyright.*
+
+You may comply with our license terms in any reasonable manner, but not in any way that suggests Privacy Guides endorses you or your use.
+
+You **may not** use the Privacy Guides branding in your own project without express approval from this project. Privacy Guides's brand trademarks include the "Privacy Guides" wordmark and shield logo.
+
+When you contribute to our website you remain the copyright holder of your contributions, but you agree to contribute any creative content under the CC-BY-SA-4.0 license, any machine-readable code under the MIT license, and you agree to grant Privacy Guides a perpetual, worldwide, non-exclusive, transferable, royalty-free, irrevocable license with the right to sublicense such rights through multiple tiers of sublicensees, to reproduce, modify, display, perform and distribute your contribution as part of our project.
+
+<!-- SPDX-SnippetEnd -->
 
 ## Contributors
 

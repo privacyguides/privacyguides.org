@@ -15,6 +15,15 @@ license: BY-SA
 description: When sharing files, it's important to remove associated metadata. Image files commonly include Exif data, and sometimes photos even include GPS coordinates within its metadata.
 schema_type: AnalysisNewsArticle
 ---
+
+<!--
+SPDX-FileCopyrightText: 2022-2026 The Privacy Guides contributors
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
+<!-- rumdl-disable MD077 -->
+
 # Removing Metadata From Your Photos, Videos, and Other Files
 
 When sharing files, it's important to remove associated metadata. Image files commonly include [Exif](https://en.wikipedia.org/wiki/Exif) data, and sometimes photos even include GPS coordinates within its metadata.<!-- more -->
@@ -27,7 +36,7 @@ This guide uses the [Shortcuts](https://support.apple.com/guide/shortcuts-mac/in
 
 Shortcuts is quite intuitive to work with, so if you don't like the behavior demoed here then experiment with your own solution. For example, you could set the shortcut to take a clipboard input instead. The sky's the limit.
 
-![ExifTool Quick Action](../assets/images/metadata-removal/preview-macos.webp)
+![ExifTool Quick Action](../assets/images-blog/metadata-removal/preview-macos.webp)
 
 ### Prerequisites
 
@@ -60,10 +69,10 @@ Shortcuts is quite intuitive to work with, so if you don't like the behavior dem
 4. Add the **Run Shell Script** action to the shortcut. You may need to enable **Allow Running Scripts** in Shortcut.app's settings
 
 5. Set up the shell script action:
-     - Select **zsh** from the shell list
-     - Set the input to **Shortcut Input**
-     - Select **as arguments** for the pass input
-     - Leave **Run as administrator** unchecked
+    - Select **zsh** from the shell list
+    - Set the input to **Shortcut Input**
+    - Select **as arguments** for the pass input
+    - Leave **Run as administrator** unchecked
 
 6. Use the following as the body of the script:
 
@@ -74,7 +83,7 @@ Shortcuts is quite intuitive to work with, so if you don't like the behavior dem
     done
     ```
 
-![macOS metadata removal shortcut](../assets/images/metadata-removal/shortcut-macos.webp)
+![macOS metadata removal shortcut](../assets/images-blog/metadata-removal/shortcut-macos.webp)
 
 !!! tip "Worth Mentioning"
     The open-source [ImageOptim](https://imageoptim.com/mac) app integrates into Finder's *Services* context menu by default. While it is primarily an image optimization app, it also removes metadata.
@@ -95,7 +104,7 @@ Shortcuts is quite intuitive to work with, so if you don't like the behavior dem
 
 The lack of *good* metadata removal apps on the App Store is what makes this solution worthwhile.
 
-![Don't preserve metadata shortcut](../assets/images/metadata-removal/preview-ios.webp)
+![Don't preserve metadata shortcut](../assets/images-blog/metadata-removal/preview-ios.webp)
 
 ### Prerequisites
 
@@ -123,7 +132,7 @@ The lack of *good* metadata removal apps on the App Store is what makes this sol
 
 10. Make sure that you uncheck **preserve metadata**
 
-![iOS/iPadOS metadata removal shortcut](../assets/images/metadata-removal/shortcut-ios.webp)
+![iOS/iPadOS metadata removal shortcut](../assets/images-blog/metadata-removal/shortcut-ios.webp)
 
 ### Enabling & using the Shortcut
 
@@ -134,7 +143,7 @@ The lack of *good* metadata removal apps on the App Store is what makes this sol
 
 Windows allows you to place files in a **SendTo** folder which then appear in the *Send to* context menu. This guide will show you how to add an [ExifTool](https://www.privacyguides.org/data-redaction#exiftool) batch script to this menu.
 
-![Send to metadata removal shortcut](../assets/images/metadata-removal/preview-windows.jpg)
+![Send to metadata removal shortcut](../assets/images-blog/metadata-removal/preview-windows.jpg)
 
 ### Prerequisites
 

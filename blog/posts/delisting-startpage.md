@@ -15,9 +15,16 @@ schema_type: NewsArticle
 preview:
   cover: blog/assets/images/delisting-startpage/cover.webp
 ---
+
+<!--
+SPDX-FileCopyrightText: 2019-2026 Niek de Wilde
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 # Delisting Startpage From Privacy Guides
 
-!["Delisting Startpage" cover image](../assets/images/delisting-startpage/cover.webp)
+!["Delisting Startpage" cover image](../assets/images-blog/delisting-startpage/cover.webp)
 
 <small aria-hidden="true">Illustration: Privacy Guides | Photo: Unsplash</small>
 

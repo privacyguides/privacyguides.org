@@ -3,6 +3,14 @@ title: iOS Overview
 icon: simple/apple
 description: iOS is a mobile operating system developed by Apple for the iPhone.
 ---
+
+<!--
+SPDX-FileCopyrightText: 2023-2026 Jonah Aragon
+SPDX-FileCopyrightText: 2023-2026 The Privacy Guides contributors
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 **iOS** and **iPadOS** are proprietary mobile operating systems developed by Apple for their iPhone and iPad products, respectively. If you have an Apple mobile device, you can increase your privacy by disabling some built-in telemetry features, and hardening some privacy and security settings which are built in to the system.
 
 ## Privacy Notes
@@ -126,7 +134,7 @@ Apple Intelligence can integrate with [ChatGPT](https://support.apple.com/guide/
 
 You can also have it ask for confirmation every time if you leave ChatGPT integration on:
 
-- [x] Turn on **Confirm Requests** 
+- [x] Turn on **Confirm Requests**
 
 If you don't want anyone to be able to control your phone with Siri when it is locked, you can turn that off here.
 
@@ -229,11 +237,11 @@ When an app prompts you for access to your device's photo library, iOS provides 
 
 Rather than allow an app to access all the photos on your device, you can allow it to only access whichever photos you choose by tapping the "Select Photos..." option in the permission dialog. You can change photo access permissions at any time by navigating to **Settings** → **Privacy & Security** → **Photos**.
 
-![Photo Permissions](../assets/img/ios/photo-permissions-light.png#only-light) ![Photo Permissions](../assets/img/ios/photo-permissions-dark.png#only-dark)
+![Photo Permissions](../assets/images-localized/ios/photo-permissions-light.png#only-light) ![Photo Permissions](../assets/images-localized/ios/photo-permissions-dark.png#only-dark)
 
 **Add Photos Only** is a permission that only gives an app the ability to download photos to the photo library. Not all apps which request photo library access provide this option.
 
-![Private Access](../assets/img/ios/private-access-light.png#only-light) ![Private Access](../assets/img/ios/private-access-dark.png#only-dark)
+![Private Access](../assets/images-localized/ios/private-access-light.png#only-light) ![Private Access](../assets/images-localized/ios/private-access-dark.png#only-dark)
 
 Some apps also support **Private Access**, which functions similarly to the **Limited Access** permission. However, photos shared to apps using Private Access include their location by default. We recommend unchecking this setting if you do not [remove photo metadata](../data-redaction.md) beforehand.
 
@@ -241,7 +249,7 @@ Some apps also support **Private Access**, which functions similarly to the **Li
 
 Similarly, rather than allow an app to access all the contacts saved on your device, you can allow it to only access whichever contacts you choose. You can change contact access permissions at any time by navigating to **Settings** → **Privacy & Security** → **Contacts**.
 
-![Contact Permissions](../assets/img/ios/contact-permissions-light.png#only-light) ![Contact Permissions](../assets/img/ios/contact-permissions-dark.png#only-dark)
+![Contact Permissions](../assets/images-localized/ios/contact-permissions-light.png#only-light) ![Contact Permissions](../assets/images-localized/ios/contact-permissions-dark.png#only-dark)
 
 ### Require Biometrics and Hide Apps
 

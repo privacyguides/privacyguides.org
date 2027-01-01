@@ -16,9 +16,16 @@ schema_type: OpinionNewsArticle
 preview:
   cover: blog/assets/images/security-privacy-anonymity/cover.jpeg
 ---
+
+<!--
+SPDX-FileCopyrightText: 2021-2026 Nate Bartram
+
+SPDX-License-Identifier: CC-BY-4.0
+-->
+
 # Security, Privacy, and Anonymity
 
-![](../assets/images/security-privacy-anonymity/cover.jpeg)
+![](../assets/images-blog/security-privacy-anonymity/cover.jpeg)
 
 <small aria-hidden="true">Image: Unsplash</small>
 
